@@ -13,3 +13,5 @@ python3 main.py
 ```
 
 Standard library only, deterministic, no network.
+
+Bounty: https://make.fun/bounty/u-anhtan7d123-funniest-one-line-review-of-your-own-6b31f1fd
